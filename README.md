@@ -27,6 +27,8 @@
 
 | Project | What it demonstrates | Links |
 | --- | --- | --- |
+| **Voltix Electrical** | Bilingual electrical-services website with scroll-driven storytelling, interactive Three.js scenes, and video. | [Site](https://shanajtech.github.io/voltix-electrical/) · [Code](https://github.com/shanajtech/voltix-electrical) |
+| **Khaja Enterprise** | Bengali-first electrical-services website with English pages, a full-width video hero, and a WhatsApp quote flow. | [Site](https://khaja-enterprise.vercel.app/) |
 | **SalonBook Studio** | Salon booking interface with a service catalog, appointment requests, admin dashboard and Stripe Checkout integration. | [Demo](https://salonbook-studio-client-ktn7.vercel.app) · [Code](https://github.com/shanajtech/salonbook-studio-client) |
 | **Agence Landing Page** | Digital agency landing page with service cards, a work gallery and a quote form interface. | [Demo](https://shanajtech.github.io/AgenceLandingPage/) · [Code](https://github.com/shanajtech/AgenceLandingPage) |
 | **JAYRA One Space** | Bengali and English AI companion with text chat, voice input and spoken replies. | [Demo](https://jayra-one-space.vercel.app/) · [Code](https://github.com/shanajtech/JAYRA-One-Space) |
