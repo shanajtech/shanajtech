@@ -23,32 +23,17 @@
 
 <hr>
 
-## Selected Projects
+##  About Me
 
-| Project | What it demonstrates | Links |
-| --- | --- | --- |
-| **Voltix Electrical** | Bilingual electrical-services website with scroll-driven storytelling, interactive Three.js scenes, and video. | [Site](https://shanajtech.github.io/voltix-electrical/) · [Code](https://github.com/shanajtech/voltix-electrical) |
-| **Khaja Enterprise** | Bengali-first electrical-services website with English pages, a full-width video hero, and a WhatsApp quote flow. | [Site](https://khaja-enterprise.vercel.app/) |
-| **SalonBook Studio** | Salon booking interface with a service catalog, appointment requests, admin dashboard and Stripe Checkout integration. | [Demo](https://salonbook-studio-client-ktn7.vercel.app) · [Code](https://github.com/shanajtech/salonbook-studio-client) |
-| **Agence Landing Page** | Digital agency landing page with service cards, a work gallery and a quote form interface. | [Demo](https://shanajtech.github.io/AgenceLandingPage/) · [Code](https://github.com/shanajtech/AgenceLandingPage) |
-| **JAYRA One Space** | Bengali and English AI companion with text chat, voice input and spoken replies. | [Demo](https://jayra-one-space.vercel.app/) · [Code](https://github.com/shanajtech/JAYRA-One-Space) |
-| **JYRA AI** | Windows-first React/TypeScript desktop companion prototype with a local SQLite backend. In development. | [Web preview](https://jyra-ai.vercel.app) · [Code](https://github.com/shanajtech/JYRA-AI) |
-| **StudioSpace** | Studio rental marketplace with search filters, booking requests, host dashboards and PDF invoices. | [Demo](https://studiospace-client-dusky.vercel.app) · [Code](https://github.com/shanajtech/studiospace-client) |
-| **Bazar Dor** | Responsive Bengali market price dashboard built from a Figma design. | [Demo](https://bazar-dor-sand-rho.vercel.app) · [Code](https://github.com/shanajtech/bazar-dor) |
-| **FitLog** | Responsive workout planner with search, saved workouts and browser persistence. | [Demo](https://fitlog-workout-planner.vercel.app/) · [Code](https://github.com/shanajtech/fitlog-workout-planner) |
-| **Furniro** | Furniture landing page built with HTML, CSS and jQuery. | [Demo](https://shanajtech.github.io/Furniro-Landing-Page/) · [Code](https://github.com/shanajtech/Furniro-Landing-Page) |
-| **BloodConnect** | React blood donation frontend with donor search and validated forms using demo data. | [Demo](https://blood-donation-web-app-r5p7.vercel.app/) · [Code](https://github.com/shanajtech/BloodConnect) |
-| **Dev Stack Builder** | Interactive React and TypeScript tool for building a personalized technology stack. | [Demo](https://assignment-05-woad.vercel.app) · [Code](https://github.com/shanajtech/DevStackBuilder) |
-
----
-
-## About Me
-
-I'm a frontend developer based in Bangladesh. I build responsive landing pages and interactive web apps with React, Next.js, TypeScript, and Tailwind CSS.
-
-I can turn a Figma design into a web page, fix mobile layout issues, and build reusable UI components. My portfolio includes booking interfaces, dashboards, and bilingual chat experiences.
-
-I'm available for freelance frontend work. If you'd like a quote, send me your design, a page link, or a screenshot of the issue. [LinkedIn](https://www.linkedin.com/in/shanajtech/) · [Email](mailto:shanajj3399@gmail.com)
+- 💻 Frontend Developer focused on creating clean and engaging web interfaces
+- ⚛️ Building interactive applications with **React & JavaScript**
+- 🎨 Turning designs and ideas into functional frontend experiences
+- 📱 Building layouts for modern web experiences
+- 🧩 Creating reusable components and organized frontend code
+- 🛠️ Interested in frontend bug fixing and UI improvements
+- 🌱 Currently learning **Next.js, Node.js & API Integration**
+- 🤝 Open to **freelance frontend projects, remote work & collaborations**
+- 📍 Based in Bangladesh
 
 ---
 
@@ -125,6 +110,74 @@ I'm available for freelance frontend work. If you'd like a quote, send me your d
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="42" height="42" alt="Figma" />
 </p>
+
+---
+
+#  Featured Projects
+
+##  BloodConnect
+
+A React-based blood donation frontend application designed to make donor searching and blood request workflows simple and accessible.
+
+###  Highlights
+- Blood donor search interface
+- Emergency blood request
+- Advance blood request
+- Donor registration with validation
+- User profile interface
+- Multi-page navigation with React Router
+
+**Tech:** React • JavaScript • React Router • Tailwind CSS • Vite
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://blood-donation-web-app-r5p7.vercel.app/)
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/shanajtech/BloodConnect)
+
+---
+
+##  Dev Stack Builder
+
+An interactive React and TypeScript application where users can explore development technologies and build their own personalized technology stack.
+
+###  Highlights
+- Explore development technologies
+- Add & remove technologies
+- Duplicate selection prevention
+- Dynamic JSON data
+- React Toastify notifications
+- Interactive state-based UI
+
+**Tech:** React • TypeScript • Tailwind CSS • DaisyUI • Vite
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://assignment-05-woad.vercel.app)
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/shanajtech/DevStackBuilder)
+
+---
+
+##  NEIR Smart Assistant
+
+A React frontend application featuring a multi-page interface for NEIR-related information and device registration workflows.
+
+###  Highlights
+- Multi-page interface
+- New device registration UI
+- Existing device registration UI
+- React Router navigation
+- Component-based frontend structure
+
+**Tech:** React • JavaScript • React Router • Tailwind CSS • Vite
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=githubpages&logoColor=white)](https://nei-rsmartassistent.vercel.app/)
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/shanajtech/NEIR-Smart-Assistant)
+
+---
+
+##  Furniro Landing Page
+
+A furniture landing page focused on modern visual presentation, structured layouts, typography, and clean frontend implementation.
+
+**Tech:** HTML5 • CSS3 • jQuery
+
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/shanajtech/Furniro-Landing-Page)
 
 ---
 
