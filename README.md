@@ -29,8 +29,9 @@
 | --- | --- | --- |
 | **SalonBook Studio** | Salon booking interface with a service catalog, appointment requests, admin dashboard and Stripe Checkout integration. | [Demo](https://salonbook-studio-client-ktn7.vercel.app) · [Code](https://github.com/shanajtech/salonbook-studio-client) |
 | **Agence Landing Page** | Digital agency landing page with service cards, a work gallery and a quote form interface. | [Demo](https://shanajtech.github.io/AgenceLandingPage/) · [Code](https://github.com/shanajtech/AgenceLandingPage) |
-| **StudioSpace** | Studio rental marketplace with search filters, booking requests, host dashboards and PDF invoices. | [Demo](https://studiospace-client-dusky.vercel.app) · [Code](https://github.com/shanajtech/studiospace-client) |
 | **JAYRA One Space** | Bengali and English AI companion with text chat, voice input and spoken replies. | [Demo](https://jayra-one-space.vercel.app/) · [Code](https://github.com/shanajtech/JAYRA-One-Space) |
+| **JYRA AI** | Windows-first React/TypeScript desktop companion prototype with a local SQLite backend. In development. | [Web preview](https://jyra-ai.vercel.app) · [Code](https://github.com/shanajtech/JYRA-AI) |
+| **StudioSpace** | Studio rental marketplace with search filters, booking requests, host dashboards and PDF invoices. | [Demo](https://studiospace-client-dusky.vercel.app) · [Code](https://github.com/shanajtech/studiospace-client) |
 | **Bazar Dor** | Responsive Bengali market price dashboard built from a Figma design. | [Demo](https://bazar-dor-sand-rho.vercel.app) · [Code](https://github.com/shanajtech/bazar-dor) |
 | **FitLog** | Responsive workout planner with search, saved workouts and browser persistence. | [Demo](https://fitlog-workout-planner.vercel.app/) · [Code](https://github.com/shanajtech/fitlog-workout-planner) |
 | **Furniro** | Furniture landing page built with HTML, CSS and jQuery. | [Demo](https://shanajtech.github.io/Furniro-Landing-Page/) · [Code](https://github.com/shanajtech/Furniro-Landing-Page) |
@@ -39,17 +40,13 @@
 
 ---
 
-##  About Me
+## About Me
 
-- 💻 Frontend Developer focused on creating clean and engaging web interfaces
-- ⚛️ Building interactive applications with **React & JavaScript**
-- 🎨 Turning designs and ideas into functional frontend experiences
-- 📱 Building layouts for modern web experiences
-- 🧩 Creating reusable components and organized frontend code
-- 🛠️ Interested in frontend bug fixing and UI improvements
-- 🌱 Currently learning **Next.js, Node.js & API Integration**
-- 🤝 Open to **freelance frontend projects, remote work & collaborations**
-- 📍 Based in Bangladesh
+I'm a frontend developer based in Bangladesh. I build responsive landing pages and interactive web apps with React, Next.js, TypeScript, and Tailwind CSS.
+
+I can turn a Figma design into a web page, fix mobile layout issues, and build reusable UI components. My portfolio includes booking interfaces, dashboards, and bilingual chat experiences.
+
+I'm available for freelance frontend work. If you'd like a quote, send me your design, a page link, or a screenshot of the issue. [LinkedIn](https://www.linkedin.com/in/shanajtech/) · [Email](mailto:shanajj3399@gmail.com)
 
 ---
 
